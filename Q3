@@ -1,0 +1,23 @@
+# filename: pattern_q3.py
+# HIT137 - Question 3
+# Prints a pattern of * based on user input n
+
+def print_pattern(n):
+    # Top pyramid part
+    for i in range(1, n + 1):
+        spaces = " " * (n - i)
+        stars = "*" * (2 * i - 1)
+        print(spaces + stars)
+
+    # Bottom line part
+    for j in range(n - 1):
+        spaces = " " * (n - 1)
+        print(spaces + "*")
+
+def main():
+    # Read user input
+    n = int(input("Enter the value of n: "))
+    print_pattern(n)
+
+if __name__ == "__main__":
+    main()
